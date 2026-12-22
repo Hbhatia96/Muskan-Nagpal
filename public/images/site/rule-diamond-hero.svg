@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="249" height="10" viewBox="0 0 249 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Gold rule with diamond" clip-path="url(#clip0_0_235)">
+<g id="Vector">
+<path d="M0 5H118.5ZM130.5 5H249Z" fill="black"/>
+<path d="M0 5H118.5M130.5 5H249" stroke="#BD9860"/>
+</g>
+<path id="Vector_2" d="M124.5 1L128.5 5L124.5 9L120.5 5L124.5 1Z" stroke="#A77B45"/>
+<path id="Vector_3" d="M124.5 3L126.5 5L124.5 7L122.5 5L124.5 3Z" fill="#A77B45"/>
+</g>
+<defs>
+<clipPath id="clip0_0_235">
+<rect width="249" height="10" fill="white"/>
+</clipPath>
+</defs>
+</svg>

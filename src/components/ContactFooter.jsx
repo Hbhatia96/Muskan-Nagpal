@@ -24,7 +24,7 @@ export default function ContactFooter() {
           <h2 className="mn-contact-label">BOOKINGS &amp; INQUIRIES</h2>
           <a href={`https://wa.me/${SITE.phone.slice(1)}`} target="_blank" rel="noreferrer">
             <Icon file="icon-whatsapp.svg" w={16} h={16} />
-            +91 79826 09827
+            +91 9870145302
           </a>
           <a href={`mailto:${SITE.email}`}>
             <Icon file="icon-email.svg" w={16} h={16} />
